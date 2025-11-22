@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>p5.js 과제 모음</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>p5.js 과제 1–4 모음</h1>
+  <p class="desc">왼쪽 위부터 1, 4 / 2, 3 과제입니다.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h2>과제 1</h2>
+      <iframe src="a1/index.html" width="600" height="400"></iframe>
+      <a class="btn" href="a1/index.html" target="_blank">전체 화면 보기</a>
+    </div>
+
+    <div class="card">
+      <h2>과제 4</h2>
+      <iframe src="a4/index.html" width="600" height="400"></iframe>
+      <a class="btn" href="a4/index.html" target="_blank">전체 화면 보기</a>
+    </div>
+
+    <div class="card">
+      <h2>과제 2</h2>
+      <iframe src="a2/index.html" width="600" height="400"></iframe>
+      <a class="btn" href="a2/index.html" target="_blank">전체 화면 보기</a>
+    </div>
+
+    <div class="card">
+      <h2>과제 3</h2>
+      <iframe src="a3/index.html" width="600" height="400"></iframe>
+      <a class="btn" href="a3/index.html" target="_blank">전체 화면 보기</a>
+    </div>
+  </div>
+</body>
+</html>
